@@ -29,7 +29,7 @@ C:\Users\IkerVélezdeMendizaba\.cache\codex-runtimes\codex-primary-runtime\depen
 ## Prompt recomendado para OpenClaw
 
 ```text
-Usa el script zumaia_mar.py en modo day o week. Si te pregunto por un dia concreto, ejecuta el modo day con --openclaw y resume si merece la pena salir con una Starfisher 760 desde Zumaia. Si te pido la semana, ejecuta el modo week --days 7 --openclaw y propon las mejores ventanas para salir a pescar.
+Usa el script zumaia_mar.py en modo day o week. Si te pregunto por un dia concreto, ejecuta el modo day con --openclaw y resume si merece la pena salir con una Starfisher 760 desde Zumaia. Añade sol, luna y cambios de marea. Si te pido la semana, ejecuta el modo week --days 7 --openclaw y propon las mejores ventanas para salir a pescar priorizando seguridad de salida, cambios de marea y momentos de amanecer o atardecer.
 ```
 
 ## Cron semanal orientativo

@@ -7,9 +7,13 @@ El script cruza:
 - viento y rachas de Open-Meteo
 - oleaje y periodo de Open-Meteo Marine
 - mareas semanales de Zumaia
+- amanecer y atardecer
+- salida y puesta de luna
+- fase lunar e interpretación orientativa para pesca
 - avisos costeros de AEMET para Gipuzkoa
 
 Devuelve ventanas sugeridas de salida, con semáforo `VERDE`, `AMARILLO` o `ROJO`.
+Además resalta los cambios de marea para estimar cómo pueden afectar a la actividad del pescado.
 
 ## Archivos
 
@@ -62,12 +66,15 @@ Usa el script zumaia_mar.py para preparar partes de mar de Zumaia.
 Si te pido un día concreto:
 - ejecuta zumaia_mar.py con --mode day --when YYYY-MM-DDTHH:MM --openclaw
 - responde con el estado, la mejor ventana sugerida, el viento, las rachas, la ola, el periodo y la marea
+- añade el amanecer, atardecer, fase lunar, salida y puesta de luna
+- marca el cambio de marea anterior y el siguiente
 - piensa en una salida prudente para una Starfisher 760 desde Zumaia
 
 Si te pido la semana:
 - ejecuta zumaia_mar.py con --mode week --days 7 --openclaw
 - resume las mejores opciones para salir a pescar en los próximos 7 días
 - prioriza ventanas con marea suficiente para salir del puerto, poco oleaje y viento contenido
+- ten en cuenta amanecer, atardecer, fase lunar y proximidad a cambios de marea
 
 Si te pido datos estructurados:
 - añade --json
